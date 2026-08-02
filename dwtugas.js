@@ -22,7 +22,7 @@ function renderReview() {
 
     reviews.forEach(function(review){
 
-        const card = document.createElement("div");
+        const card = document.createElement("li");
         card.style.backgroundColor = "white";
         card.style.padding = "15px";
         card.style.marginBottom = "15px";
